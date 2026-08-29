@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationTaskSuite" verbose="1">
+
+    <test name="LoginTests">
+        <classes>
+            <class name="login.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="InventoryTests">
+        <classes>
+            <class name="inventory.InventoryTest"/>
+        </classes>
+    </test>
+
+    <test name="CartTests">
+        <classes>
+            <class name="cart.CartTest"/>
+        </classes>
+    </test>
+
+</suite>
